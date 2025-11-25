@@ -1,0 +1,602 @@
+[
+  {
+    "id": 1,
+    "question": "Hoe hoog moet het badmintonnet bij de palen zijn?",
+    "answers": [
+      "155 cm",
+      "152 cm",
+      "160 cm",
+      "150 cm"
+    ],
+    "correct": 0,
+    "explanation": "Volgens de regels moet het net bij de palen 155 cm hoog zijn."
+  },
+  {
+    "id": 2,
+    "question": "Wat is de lengte van een officieel badmintonveld?",
+    "answers": [
+      "13,40 meter",
+      "12,50 meter",
+      "14,00 meter",
+      "13,00 meter"
+    ],
+    "correct": 0,
+    "explanation": "Het speelveld is 13,40 meter lang, zowel voor enkel- als dubbelspel."
+  },
+  {
+    "id": 3,
+    "question": "Tot hoeveel punten wordt een standaard badminton game gespeeld?",
+    "answers": [
+      "21 punten",
+      "15 punten",
+      "11 punten",
+      "25 punten"
+    ],
+    "correct": 0,
+    "explanation": "Een game gaat tot 21 punten. Je moet winnen met 2 punten verschil (tot max 30)."
+  },
+  {
+    "id": 4,
+    "question": "Wat gebeurt er bij de stand 20-20?",
+    "answers": [
+      "Er wordt doorgespeeld tot er 2 punten verschil zijn (of tot 30)",
+      "Het spel stopt en het is gelijkspel",
+      "Wie het volgende punt maakt wint",
+      "Er wordt gespeeld tot 25 punten"
+    ],
+    "correct": 0,
+    "explanation": "Bij 20-20 is er een verlenging. Er moet gewonnen worden met 2 punten verschil, tot een maximum van 30 punten."
+  },
+  {
+    "id": 5,
+    "question": "Wat is de maximale score in een badminton game?",
+    "answers": [
+      "30 punten",
+      "29 punten",
+      "21 punten",
+      "25 punten"
+    ],
+    "correct": 0,
+    "explanation": "30 punten is het absolute maximum. Bij 29-29 wint degene die het 30e punt maakt."
+  },
+  {
+    "id": 6,
+    "question": "Wanneer scoor je een punt?",
+    "answers": [
+      "Bij elke rally, ongeacht wie serveert (Rally Point Systeem)",
+      "Alleen als je zelf serveert",
+      "Alleen als de tegenstander in het net slaat",
+      "Alleen bij een smash"
+    ],
+    "correct": 0,
+    "explanation": "Badminton gebruikt het Rally Point systeem: elke fout of gescoorde shuttle levert direct een punt op."
+  },
+  {
+    "id": 7,
+    "question": "Waar moet je staan bij een service als je score EVEN is (bijv. 0, 2, 4)?",
+    "answers": [
+      "In het rechter serveervak",
+      "In het linker serveervak",
+      "In het midden van het veld",
+      "Dat mag je zelf kiezen"
+    ],
+    "correct": 0,
+    "explanation": "Bij een even stand wordt er altijd vanuit het rechter serveervak geserveerd."
+  },
+  {
+    "id": 8,
+    "question": "Waar moet je staan bij een service als je score ONEVEN is (bijv. 1, 3, 5)?",
+    "answers": [
+      "In het linker serveervak",
+      "In het rechter serveervak",
+      "Achter de achterlijn",
+      "Dat mag je zelf kiezen"
+    ],
+    "correct": 0,
+    "explanation": "Bij een oneven stand wordt er altijd vanuit het linker serveervak geserveerd."
+  },
+  {
+    "id": 9,
+    "question": "Hoe moet de service geslagen worden?",
+    "answers": [
+      "Onderhands",
+      "Bovenhands",
+      "Zijwaarts",
+      "Met een sprong"
+    ],
+    "correct": 0,
+    "explanation": "De service moet altijd onderhands geslagen worden; het racketblad moet naar beneden wijzen."
+  },
+  {
+    "id": 10,
+    "question": "Waar moet het racketblad naar wijzen tijdens de service?",
+    "answers": [
+      "Naar beneden",
+      "Naar boven",
+      "Horizontaal",
+      "Naar de tegenstander"
+    ],
+    "correct": 0,
+    "explanation": "Bij een correcte onderhandse service wijst het racketblad duidelijk naar beneden."
+  },
+  {
+    "id": 11,
+    "question": "Wat is een 'Clear'?",
+    "answers": [
+      "Een hoge slag achterin het veld van de tegenstander",
+      "Een harde slag omlaag",
+      "Een zachte slag net over het net",
+      "Een vlakke strakke slag"
+    ],
+    "correct": 0,
+    "explanation": "Een clear is een slag waarbij de shuttle met een hoge boog achterin het veld van de tegenstander wordt gespeeld."
+  },
+  {
+    "id": 12,
+    "question": "Wat is een 'Smash'?",
+    "answers": [
+      "Een harde aanvallende slag met een dalende lijn",
+      "Een hoge verdedigende slag",
+      "Een slag vlak over het net",
+      "Een onderhandse opslag"
+    ],
+    "correct": 0,
+    "explanation": "De smash is de hardste slag in badminton, bedoeld om te scoren door de shuttle steil naar beneden te slaan."
+  },
+  {
+    "id": 13,
+    "question": "Wat is een 'Drop'?",
+    "answers": [
+      "Een slag vanuit het achterveld die kort achter het net valt",
+      "Een hoge slag naar de achterlijn",
+      "Een harde slag op het lichaam",
+      "Een opslag die het net raakt"
+    ],
+    "correct": 0,
+    "explanation": "Een drop wordt (vaak vanuit het achterveld) zacht gespeeld zodat hij net over het net in het voorveld van de tegenstander valt."
+  },
+  {
+    "id": 14,
+    "question": "Wat is een 'Lob'?",
+    "answers": [
+      "Een onderhandse slag vanuit het voorveld hoog naar het achterveld",
+      "Een bovenhandse slag naar beneden",
+      "Een korte service",
+      "Een slag tegen de rand van het racket"
+    ],
+    "correct": 0,
+    "explanation": "De lob is een verdedigende of opbouwende slag waarbij je de shuttle onderhands hoog achterin slaat."
+  },
+  {
+    "id": 15,
+    "question": "Wat is een 'Netdrop'?",
+    "answers": [
+      "Een heel kort tikje vlak over het net, gespeeld dicht bij het net",
+      "Een harde klap in het net",
+      "Een drop shot vanuit het achterveld",
+      "Een service die het net raakt"
+    ],
+    "correct": 0,
+    "explanation": "Een netdrop speel je als je zelf dicht bij het net staat en de shuttle heel kort over de netrand laat vallen."
+  },
+  {
+    "id": 16,
+    "question": "Telt de 'tramrails' (de buitenste stroken aan de zijkant) mee bij het ENKELSPEL?",
+    "answers": [
+      "Nee, die zijn uit",
+      "Ja, die zijn in",
+      "Alleen na de service",
+      "Alleen bij de service"
+    ],
+    "correct": 0,
+    "explanation": "Bij het enkelspel is het veld smal. De tramrails aan de zijkanten tellen niet mee."
+  },
+  {
+    "id": 17,
+    "question": "Telt de 'tramrails' (de buitenste stroken aan de zijkant) mee bij het DUBBELSPEL?",
+    "answers": [
+      "Ja, die zijn in tijdens de rally",
+      "Nee, die zijn altijd uit",
+      "Alleen bij de service",
+      "Alleen voor de serveerder"
+    ],
+    "correct": 0,
+    "explanation": "Bij het dubbelspel wordt het hele brede veld gebruikt, dus de tramrails zijn in (behalve bij de service in de lengte)."
+  },
+  {
+    "id": 18,
+    "question": "Wat is het serveervak bij een ENKELSPEL service?",
+    "answers": [
+      "Lang en smal (tot de achterste lijn, zonder zij-tramrails)",
+      "Kort en breed",
+      "Het hele veld",
+      "Tot de voorste servicelijn"
+    ],
+    "correct": 0,
+    "explanation": "Bij enkelspel mag je diep serveren tot de achterste lijn, maar niet in de breedte (tramrails)."
+  },
+  {
+    "id": 19,
+    "question": "Wat is het serveervak bij een DUBBELSPEL service?",
+    "answers": [
+      "Kort en breed (tot de binnenste achterlijn, met zij-tramrails)",
+      "Lang en smal",
+      "Tot de achterste achterlijn",
+      "Alleen het voorveld"
+    ],
+    "correct": 0,
+    "explanation": "Bij dubbelspel is het serveervak breed (tramrails in), maar korter (de achterste tramrails is uit)."
+  },
+  {
+    "id": 20,
+    "question": "Wat betekent een 'Let'?",
+    "answers": [
+      "De rally wordt opnieuw gespeeld (bijv. bij hinder)",
+      "Je hebt een punt verloren",
+      "De shuttle was uit",
+      "Je mag de service overslaan"
+    ],
+    "correct": 0,
+    "explanation": "Een let wordt geroepen bij onvoorziene gebeurtenissen (zoals een shuttle van een ander veld). Het punt wordt opnieuw gespeeld."
+  },
+  {
+    "id": 21,
+    "question": "Mag je het net aanraken met je racket tijdens het spel?",
+    "answers": [
+      "Nee, dat is een fout",
+      "Ja, zolang het net niet kapot gaat",
+      "Ja, als je de shuttle maar raakt",
+      "Alleen met de steel"
+    ],
+    "correct": 0,
+    "explanation": "Het is een fout als je het net aanraakt met je racket, lichaam of kleding terwijl de shuttle in spel is."
+  },
+  {
+    "id": 22,
+    "question": "Mag je de shuttle twee keer achter elkaar raken?",
+    "answers": [
+      "Nee, dat is een fout",
+      "Ja, als het per ongeluk is",
+      "Ja, in het dubbelspel",
+      "Ja, bij de service"
+    ],
+    "correct": 0,
+    "explanation": "Een dubbele slag (twee keer raken door dezelfde speler of zijde) is een fout."
+  },
+  {
+    "id": 23,
+    "question": "Wie mag de service ontvangen in het dubbelspel?",
+    "answers": [
+      "Alleen de speler die in het diagonale vak staat",
+      "Beide spelers mogen hem pakken",
+      "Degene die het dichtstbij staat",
+      "Degene die niet geserveerd heeft"
+    ],
+    "correct": 0,
+    "explanation": "Alleen de speler in het juiste diagonale vak mag de service retourneren. Als de partner de shuttle raakt, is het een punt voor de serveerder."
+  },
+  {
+    "id": 24,
+    "question": "Wanneer wissel je van serveervak in het dubbelspel?",
+    "answers": [
+      "Alleen als je zelf (of je partner) serveert en een punt maakt",
+      "Na elk punt",
+      "Als de tegenstander scoort",
+      "Nooit"
+    ],
+    "correct": 0,
+    "explanation": "Je wisselt alleen van kant (links/rechts) met je partner als jullie zelf serveren en een punt scoren."
+  },
+  {
+    "id": 25,
+    "question": "Wat is de breedte van een badmintonveld (dubbelspel)?",
+    "answers": [
+      "6,10 meter",
+      "5,18 meter",
+      "7,00 meter",
+      "13,40 meter"
+    ],
+    "correct": 0,
+    "explanation": "De volledige breedte voor dubbelspel is 6,10 meter."
+  },
+  {
+    "id": 26,
+    "question": "Welke tactiek is slim in het enkelspel (volgens OSM)?",
+    "answers": [
+      "De tegenstander laten lopen door naar de hoeken te spelen",
+      "Alles hard door het midden slaan",
+      "Alleen maar drops spelen",
+      "Zoveel mogelijk in het voorveld blijven staan"
+    ],
+    "correct": 0,
+    "explanation": "Een goede tactiek is de tegenstander uit de basispositie dwingen door naar de hoeken te spelen."
+  },
+  {
+    "id": 27,
+    "question": "Wat is een goede positie om naar terug te keren na een slag?",
+    "answers": [
+      "De basispositie (centraal in het veld)",
+      "Helemaal achterin",
+      "Helemaal bij het net",
+      "In de hoek waar je net geslagen hebt"
+    ],
+    "correct": 0,
+    "explanation": "Je moet proberen steeds terug te keren naar de centrale basispositie om het hele veld te kunnen dekken."
+  },
+  {
+    "id": 28,
+    "question": "Mag de serveerder op de lijnen staan tijdens de service?",
+    "answers": [
+      "Nee, hij mag niet op of tegen de lijnen staan",
+      "Ja, de lijnen horen bij het vak",
+      "Alleen op de achterlijn",
+      "Alleen op de middenlijn"
+    ],
+    "correct": 0,
+    "explanation": "Bij de service mag de serveerder niet op of tegen de lijnen van het serveervak staan."
+  },
+  {
+    "id": 29,
+    "question": "Geldt de lijn als 'in' of 'uit' tijdens de rally?",
+    "answers": [
+      "De lijn is in",
+      "De lijn is uit",
+      "Alleen de buitenkant van de lijn is uit",
+      "Dat hangt van de scheidsrechter af"
+    ],
+    "correct": 0,
+    "explanation": "Als de shuttle de lijn raakt, telt deze als 'in'."
+  },
+  {
+    "id": 30,
+    "question": "Wat is de 'Toss'?",
+    "answers": [
+      "Een loting om te bepalen wie begint of een kant kiest",
+      "Een soort service",
+      "Een pauze in het spel",
+      "Het wisselen van speelhelft"
+    ],
+    "correct": 0,
+    "explanation": "De toss is de loting voor de wedstrijd. De winnaar kiest serveren/ontvangen of een speelhelft."
+  },
+  {
+    "id": 31,
+    "question": "Wanneer wissel je van speelhelft?",
+    "answers": [
+      "Na elke game en in de 3e game bij 11 punten",
+      "Alleen na de eerste game",
+      "Na elke 10 punten",
+      "Nooit"
+    ],
+    "correct": 0,
+    "explanation": "Je wisselt na game 1, na game 2 (indien er een 3e komt), en in de 3e game halverwege (bij 11 punten)."
+  },
+  {
+    "id": 32,
+    "question": "Wat doe je als de shuttle tijdens de service het net raakt maar wel goed valt?",
+    "answers": [
+      "Het spel gaat door (service is goed)",
+      "Het is een fout",
+      "Het is een let (opnieuw)",
+      "Alleen in dubbelspel mag dit"
+    ],
+    "correct": 0,
+    "explanation": "Vroeger was dit een let, maar tegenwoordig gaat het spel gewoon door als de service verder correct is."
+  },
+  {
+    "id": 33,
+    "question": "Wat is een tactisch doel van de 'Clear'?",
+    "answers": [
+      "Tijd winnen en de tegenstander naar achteren dwingen",
+      "Direct scoren met snelheid",
+      "De tegenstander naar het net lokken",
+      "De shuttle laag houden"
+    ],
+    "correct": 0,
+    "explanation": "Met een hoge clear dwing je de tegenstander naar de achterlijn en krijg je zelf tijd om terug naar de basis te gaan."
+  },
+  {
+    "id": 34,
+    "question": "Wat betekent 'diagonaal' serveren?",
+    "answers": [
+      "Van rechts naar links (schuin oversteken) of andersom",
+      "Recht vooruit slaan",
+      "Langs de zijlijn slaan",
+      "Naar jezelf slaan"
+    ],
+    "correct": 0,
+    "explanation": "De service moet altijd schuin (diagonaal) naar het vak van de tegenstander gespeeld worden."
+  },
+  {
+    "id": 35,
+    "question": "Mag je de shuttle slaan voordat deze over het net is (aan de kant van de tegenstander)?",
+    "answers": [
+      "Nee, je moet wachten tot hij boven jouw veld is",
+      "Ja, als je het net maar niet raakt",
+      "Ja, bij een smash",
+      "Ja, als je snel bent"
+    ],
+    "correct": 0,
+    "explanation": "Je mag de shuttle pas raken als deze het net gepasseerd is en boven jouw speelhelft hangt (over het net 'volgen' mag wel na de slag)."
+  },
+  {
+    "id": 36,
+    "question": "Wat doe je als je twijfelt of de shuttle in of uit was?",
+    "answers": [
+      "Je speelt een let (punt opnieuw)",
+      "Je geeft het punt aan de tegenstander",
+      "Je pakt het punt zelf",
+      "Je vraagt het publiek"
+    ],
+    "correct": 0,
+    "explanation": "Bij twijfel (en geen scheidsrechter) is het sportief en gebruikelijk om een let te spelen."
+  },
+  {
+    "id": 37,
+    "question": "Hoeveel games moet je winnen om de wedstrijd te winnen (Best of 3)?",
+    "answers": [
+      "2 games",
+      "3 games",
+      "1 game",
+      "4 games"
+    ],
+    "correct": 0,
+    "explanation": "Een wedstrijd bestaat uit 'best of 3', dus wie als eerste 2 games wint, wint de wedstrijd."
+  },
+  {
+    "id": 38,
+    "question": "Mag je de shuttle vangen en gooien?",
+    "answers": [
+      "Nee, de shuttle moet geslagen worden",
+      "Ja, als het maar in één beweging is",
+      "Alleen bij de service",
+      "Alleen in noodgevallen"
+    ],
+    "correct": 0,
+    "explanation": "De shuttle mag niet op het racket blijven 'plakken' (dragen) of gegooid worden."
+  },
+  {
+    "id": 39,
+    "question": "Wat is de forehand?",
+    "answers": [
+      "Een slag met de palm van je hand naar voren",
+      "Een slag met de rug van je hand naar voren",
+      "Een slag boven je hoofd",
+      "Een opslag"
+    ],
+    "correct": 0,
+    "explanation": "De forehand is de slag waarbij de handpalm in de slagrichting wijst."
+  },
+  {
+    "id": 40,
+    "question": "Wat is de backhand?",
+    "answers": [
+      "Een slag met de rug van je hand naar voren",
+      "Een slag met de palm van je hand naar voren",
+      "Een slag achter je rug",
+      "Een slag tussen je benen"
+    ],
+    "correct": 0,
+    "explanation": "De backhand speel je met de rug van de hand naar de slagrichting toe."
+  },
+  {
+    "id": 41,
+    "question": "Welke kleur kaart kan een scheidsrechter geven bij wangedrag?",
+    "answers": [
+      "Geel, Rood of Zwart",
+      "Alleen Geel",
+      "Groen en Blauw",
+      "Oranje"
+    ],
+    "correct": 0,
+    "explanation": "In officieel badminton bestaan gele (waarschuwing), rode (fout/punt tegen) en zwarte (diskwalificatie) kaarten."
+  },
+  {
+    "id": 42,
+    "question": "Als de shuttle het plafond raakt, wat is dan de beslissing?",
+    "answers": [
+      "Fout (punt voor tegenstander) of Let (afhankelijk van halhoogte regels)",
+      "Altijd doorspelen",
+      "Altijd een let",
+      "Punt voor degene die sloeg"
+    ],
+    "correct": 0,
+    "explanation": "Meestal is het plafond 'uit' en dus een fout, tenzij lokaal is afgesproken dat het een let is bij een laag plafond."
+  },
+  {
+    "id": 43,
+    "question": "Wat is een 'drive'?",
+    "answers": [
+      "Een vlakke, snelle slag laag over het net",
+      "Een hoge bal",
+      "Een service",
+      "Een smash"
+    ],
+    "correct": 0,
+    "explanation": "Een drive is een vlakke slag die horizontaal over het net wordt geslagen."
+  },
+  {
+    "id": 44,
+    "question": "Hoeveel veren heeft een officiële shuttle meestal?",
+    "answers": [
+      "16",
+      "12",
+      "20",
+      "10"
+    ],
+    "correct": 0,
+    "explanation": "Een traditionele verenshuttle heeft 16 veren."
+  },
+  {
+    "id": 45,
+    "question": "Wat is de 'korte service'?",
+    "answers": [
+      "Een service die net over het net in het voorveld landt",
+      "Een service die achterin valt",
+      "Een harde service",
+      "Een service die mislukt"
+    ],
+    "correct": 0,
+    "explanation": "De korte service wordt zacht gespeeld en landt net achter de servicelijn van de tegenstander."
+  },
+  {
+    "id": 46,
+    "question": "Mag je schijnbewegingen maken tijdens de service?",
+    "answers": [
+      "Nee, de beweging moet vloeiend zijn",
+      "Ja, om de tegenstander te foppen",
+      "Alleen met je ogen",
+      "Ja, zolang je voeten staan"
+    ],
+    "correct": 0,
+    "explanation": "De servicebeweging moet één vloeiende beweging zijn zonder onderbreking om te misleiden."
+  },
+  {
+    "id": 47,
+    "question": "Als de serveerder het punt wint in het dubbelspel, wie serveert dan het volgende punt?",
+    "answers": [
+      "Dezelfde serveerder",
+      "Zijn partner",
+      "De tegenstander",
+      "Dat mag je kiezen"
+    ],
+    "correct": 0,
+    "explanation": "Zolang je punten scoort, blijf je serveren. Je wisselt wel van vak."
+  },
+  {
+    "id": 48,
+    "question": "Wat gebeurt er als de ontvanger nog niet klaar staat bij de service?",
+    "answers": [
+      "Het is een let (opnieuw), mits de ontvanger geen poging deed",
+      "Punt voor de serveerder",
+      "Punt voor de ontvanger",
+      "Gewoon doorspelen"
+    ],
+    "correct": 0,
+    "explanation": "De serveerder mag pas slaan als de ontvanger klaar is. Als de ontvanger niet reageert, is het een let."
+  },
+  {
+    "id": 49,
+    "question": "Wat is de 'servicelijn'?",
+    "answers": [
+      "De voorste lijn van het serveervak",
+      "De achterlijn",
+      "De zijlijn",
+      "De middenlijn"
+    ],
+    "correct": 0,
+    "explanation": "De shuttle moet bij de service over de voorste servicelijn heen gaan om 'in' te zijn."
+  },
+  {
+    "id": 50,
+    "question": "Welk materiaal wordt vaak gebruikt voor beginners shuttles?",
+    "answers": [
+      "Nylon (plastic)",
+      "Veren",
+      "Hout",
+      "Rubber"
+    ],
+    "correct": 0,
+    "explanation": "Nylon shuttles gaan langer mee en worden veel gebruikt in het onderwijs en door recreanten."
+  }
+]

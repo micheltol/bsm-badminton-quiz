@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Badminton Quiz</title>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --secondary: #1e40af;
+            --background: #f3f4f6;
+            --surface: #ffffff;
+            --text: #1f2937;
+            --correct: #22c55e;
+            --incorrect: #ef4444;
+            --warning: #eab308;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background-color: var(--background);
+            color: var(--text);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .container {
+            background: var(--surface);
+            padding: 2rem;
+            border-radius: 1rem;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            width: 100%;
+            max-width: 600px;
+            text-align: center;
+        }
+
+        h1 {
+            margin-bottom: 1.5rem;
+            color: var(--secondary);
+            font-size: 1.8rem;
+        }
+
+        button {
+            background-color: var(--primary);
+            color: white;
+            border: none;
+            padding: 0.75rem 1.5rem;
+            border-radius: 0.5rem;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: background-color 0.2s;
+            margin: 0.5rem;
+            width: 100%;
+            max-width: 300px;
+        }
+
+        button:hover {
+            background-color: var(--secondary);
+        }
+
+        button:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+
+        .btn-option {
+            background-color: white;
+            color: var(--text);
+            border: 2px solid #e5e7eb;
+            margin: 0.5rem 0;
+            text-align: left;
+            transition: all 0.2s;
+        }
+
+        .btn-option:hover:not(:disabled) {
+            border-color: var(--primary);
+            background-color: #eff6ff;
+        }
+
+        .btn-option.correct {
+            background-color: #dcfce7 !important;
+            border-color: var(--correct) !important;
+            color: #166534 !important;
+        }
+
+        .btn-option.incorrect {
+            background-color: #fee2e2 !important;
+            border-color: var(--incorrect) !important;
+            color: #991b1b !important;
+        }
+
+        .hidden {
+            display: none !important;
+        }
+
+        .progress-bar {
+            width: 100%;
+            height: 10px;
+            background-color: #e5e7eb;
+            border-radius: 5px;
+            margin-bottom: 1.5rem;
+            overflow: hidden;
+        }
+
+        .progress-fill {
+            height: 100%;
+            background-color: var(--primary);
+            width: 0%;
+            transition: width 0.3s ease;
+        }
+
+        .question-text {
+            font-size: 1.25rem;
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+            line-height: 1.5;
+        }
+
+        .feedback-box {
+            margin-top: 1.5rem;
+            padding: 1rem;
+            border-radius: 0.5rem;
+            background-color: #f8fafc;
+            border: 1px solid #e2e8f0;
+            text-align: left;
+        }
+
+        .feedback-title {
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+            display: block;
+        }
+
+        .score-circle {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.5rem;
+            font-weight: bold;
+            margin: 2rem auto;
+            border: 8px solid;
+        }
+
+        .score-red { border-color: var(--incorrect); color: var(--incorrect); }
+        .score-yellow { border-color: var(--warning); color: var(--warning); }
+        .score-green { border-color: var(--correct); color: var(--correct); }
+
+        /* Spinner */
+        .loader {
+            border: 4px solid #f3f3f3;
+            border-top: 4px solid var(--primary);
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            animation: spin 1s linear infinite;
+            margin: 20px auto;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        @media (max-width: 600px) {
+            .container { padding: 1.5rem; }
+            h1 { font-size: 1.5rem; }
+            .question-text { font-size: 1.1rem; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container" id="game-container">
+    <!-- Screen: Menu -->
+    <div id="menu-screen">
+        <h1>Badminton Spelregels</h1>
+        <p style="margin-bottom: 2rem;">Kies het aantal vragen om te starten:</p>
+        <button onclick="startGame(10)">10 Vragen</button>
+        <button onclick="startGame(20)">20 Vragen</button>
+        <button onclick="startGame(50)">50 Vragen</button>
+        <button onclick="startGame(100)">100 Vragen</button>
+        <p id="error-msg" style="color: red; margin-top: 1rem;" class="hidden"></p>
+    </div>
+
+    <!-- Screen: Loading -->
+    <div id="loading-screen" class="hidden">
+        <div class="loader"></div>
+        <p>Vragen laden...</p>
+    </div>
+
+    <!-- Screen: Quiz -->
+    <div id="quiz-screen" class="hidden">
+        <div class="progress-bar">
+            <div class="progress-fill" id="progress-fill"></div>
+        </div>
+        <p style="color: #6b7280; font-size: 0.9rem; margin-bottom: 0.5rem;">
+            Vraag <span id="current-q-num">1</span> van <span id="total-q-num">10</span>
+        </p>
+        <div class="question-text" id="question-text"></div>
+        <div id="answers-container"></div>
+        
+        <div id="feedback-container" class="feedback-box hidden">
+            <span class="feedback-title" id="feedback-title"></span>
+            <p id="feedback-text"></p>
+            <button onclick="nextQuestion()" style="margin: 1rem 0 0 0; width: auto;">Volgende vraag</button>
+        </div>
+    </div>
+
+    <!-- Screen: Result -->
+    <div id="result-screen" class="hidden">
+        <h1>Resultaat</h1>
+        <div id="score-circle" class="score-circle">
+            0%
+        </div>
+        <p id="score-text" style="font-size: 1.2rem; margin-bottom: 2rem;"></p>
+        <button onclick="resetGame()">Opnieuw Spelen</button>
+    </div>
+</div>
+
+<script>
+    // State
+    let allQuestions = [];
+    let gameQuestions = [];
+    let currentQuestionIndex = 0;
+    let score = 0;
+    let maxQuestions = 10;
+    
+    // Elements
+    const screens = {
+        menu: document.getElementById('menu-screen'),
+        loading: document.getElementById('loading-screen'),
+        quiz: document.getElementById('quiz-screen'),
+        result: document.getElementById('result-screen')
+    };
+
+    const ui = {
+        progressFill: document.getElementById('progress-fill'),
+        currentQNum: document.getElementById('current-q-num'),
+        totalQNum: document.getElementById('total-q-num'),
+        questionText: document.getElementById('question-text'),
+        answersContainer: document.getElementById('answers-container'),
+        feedbackContainer: document.getElementById('feedback-container'),
+        feedbackTitle: document.getElementById('feedback-title'),
+        feedbackText: document.getElementById('feedback-text'),
+        scoreCircle: document.getElementById('score-circle'),
+        scoreText: document.getElementById('score-text'),
+        errorMsg: document.getElementById('error-msg')
+    };
+
+    // Load State from LocalStorage on load
+    window.onload = () => {
+        const savedState = localStorage.getItem('badmintonQuizState');
+        if (savedState) {
+            try {
+                const state = JSON.parse(savedState);
+                // Basic check if state is valid and game was in progress
+                if (state.gameQuestions && state.gameQuestions.length > 0 && !state.finished) {
+                    allQuestions = state.allQuestions || []; // Might be empty if reloaded, handled below
+                    gameQuestions = state.gameQuestions;
+                    currentQuestionIndex = state.currentQuestionIndex;
+                    score = state.score;
+                    maxQuestions = state.maxQuestions;
+                    
+                    showScreen('quiz');
+                    renderQuestion();
+                }
+            } catch (e) {
+                console.error("Save state error", e);
+                localStorage.removeItem('badmintonQuizState');
+            }
+        }
+    };
+
+    function showScreen(screenName) {
+        Object.values(screens).forEach(el => el.classList.add('hidden'));
+        screens[screenName].classList.remove('hidden');
+    }
+
+    async function startGame(count) {
+        maxQuestions = count;
+        showScreen('loading');
+        ui.errorMsg.classList.add('hidden');
+
+        try {
+            // Fetch questions from external JSON file
+            const response = await fetch('./questions.json');
+            if (!response.ok) throw new Error("Kan vragenbestand niet laden");
+            
+            allQuestions = await response.json();
+            
+            // Shuffle and slice
+            gameQuestions = allQuestions
+                .sort(() => 0.5 - Math.random())
+                .slice(0, Math.min(count, allQuestions.length));
+
+            // Reset State
+            currentQuestionIndex = 0;
+            score = 0;
+
+            saveState();
+            showScreen('quiz');
+            renderQuestion();
+
+        } catch (error) {
+            console.error(error);
+            showScreen('menu');
+            ui.errorMsg.textContent = "Error: Zorg dat questions.json in dezelfde map staat. (Voor lokaal testen: gebruik een lokale server)";
+            ui.errorMsg.classList.remove('hidden');
+        }
+    }
+
+    function renderQuestion() {
+        const q = gameQuestions[currentQuestionIndex];
+        
+        // UI Updates
+        ui.currentQNum.textContent = currentQuestionIndex + 1;
+        ui.totalQNum.textContent = gameQuestions.length;
+        ui.progressFill.style.width = `${((currentQuestionIndex) / gameQuestions.length) * 100}%`;
+        
+        ui.questionText.textContent = q.question;
+        ui.feedbackContainer.classList.add('hidden');
+        ui.answersContainer.innerHTML = '';
+
+        // Generate Buttons
+        q.answers.forEach((answer, index) => {
+            const btn = document.createElement('button');
+            btn.className = 'btn-option';
+            btn.textContent = answer;
+            btn.onclick = () => handleAnswer(index, btn);
+            ui.answersContainer.appendChild(btn);
+        });
+    }
+
+    function handleAnswer(selectedIndex, btnElement) {
+        const q = gameQuestions[currentQuestionIndex];
+        const isCorrect = selectedIndex === q.correct;
+        const buttons = ui.answersContainer.querySelectorAll('button');
+
+        // Disable all buttons
+        buttons.forEach(b => b.disabled = true);
+
+        // Highlight selected
+        if (isCorrect) {
+            btnElement.classList.add('correct');
+            ui.feedbackTitle.textContent = "Goed!";
+            ui.feedbackTitle.style.color = "var(--correct)";
+            score++;
+        } else {
+            btnElement.classList.add('incorrect');
+            // Show real correct one
+            buttons[q.correct].classList.add('correct');
+            ui.feedbackTitle.textContent = "Fout!";
+            ui.feedbackTitle.style.color = "var(--incorrect)";
+        }
+
+        // Show Explanation
+        ui.feedbackText.textContent = q.explanation;
+        ui.feedbackContainer.classList.remove('hidden');
+
+        // Save progress
+        saveState();
+    }
+
+    function nextQuestion() {
+        currentQuestionIndex++;
+        if (currentQuestionIndex >= gameQuestions.length) {
+            finishGame();
+        } else {
+            renderQuestion();
+            saveState();
+        }
+    }
+
+    function finishGame() {
+        showScreen('result');
+        const percentage = Math.round((score / gameQuestions.length) * 100);
+        
+        // Reset classes
+        ui.scoreCircle.className = 'score-circle';
+        
+        if (percentage < 50) {
+            ui.scoreCircle.classList.add('score-red');
+        } else if (percentage <= 67) {
+            ui.scoreCircle.classList.add('score-yellow');
+        } else {
+            ui.scoreCircle.classList.add('score-green');
+        }
+
+        ui.scoreCircle.textContent = `${percentage}%`;
+        ui.scoreText.textContent = `Je hebt ${score} van de ${gameQuestions.length} vragen goed beantwoord.`;
+        
+        // Clear Local Storage logic for "active game", but technically we can just clear it or mark finished
+        localStorage.removeItem('badmintonQuizState');
+    }
+
+    function resetGame() {
+        showScreen('menu');
+    }
+
+    function saveState() {
+        const state = {
+            gameQuestions,
+            currentQuestionIndex,
+            score,
+            maxQuestions,
+            finished: false
+        };
+        localStorage.setItem('badmintonQuizState', JSON.stringify(state));
+    }
+</script>
+
+</body>
+</html>
